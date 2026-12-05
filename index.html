@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thanyathon Kitsakun – Resume & Portfolio</title>
 <meta name="description" content="Resume and portfolio of Thanyathon Kitsakun">
-<meta name="theme-color" content="#2c4fd8">
+<meta name="theme-color" content="#0B1220">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Thanyathon Kitsakun – Resume & Portfolio">
 <meta property="og:description" content="Student & aspiring web developer. Projects, skills and CV.">
@@ -146,6 +146,63 @@ footer{text-align:center;color:var(--muted);font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){.sk,.sk-card,.learn li,.sk-level,.meter i{transition:none}.sk:hover,.sk-card:hover,.learn li:hover{transform:none}}
 @media print{.sk-card,.learn,.sk-card{box-shadow:none}}
+
+/* Portfolio refresh — editorial styling */
+:root{--bg:#f7f9fc;--ink:#14223d;--muted:#66748c;--line:#e3e8f1;--accent:#3158d8;--tag:#edf2ff;--shadow:0 14px 44px -30px rgba(21,38,80,.25)}
+body{background:var(--bg);background-image:radial-gradient(ellipse 650px 380px at 78% -8%,rgba(49,88,216,.07),transparent)}
+.wrap{max-width:1220px;grid-template-columns:286px minmax(0,1fr);gap:64px;padding-top:54px}
+aside{border-radius:20px;padding:30px 25px;box-shadow:0 15px 55px -42px rgba(26,46,99,.4)}
+.avatar{width:74px;height:74px;font-size:28px;box-shadow:none;border-radius:17px}
+h1{font-size:25px;margin-top:22px}.role{font-size:14px}.status{font-size:12px;margin-bottom:22px}.status .dot{animation:none}
+.sidebar-label,.section-kicker{font-size:11px;letter-spacing:.14em;font-weight:700;color:var(--accent)}
+.sidebar-label{margin:12px 0 10px;color:var(--muted)}
+nav{display:grid;grid-template-columns:1fr;gap:9px}nav .btn{text-align:center}
+.btn{padding:11px 16px;border-radius:9px}.btn.primary{box-shadow:0 7px 18px -10px var(--accent)}
+main{min-width:0}.intro{padding:22px 0 4px;margin-bottom:78px}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--accent);font-size:11px;font-weight:700;letter-spacing:.14em;margin-bottom:21px}.eyebrow-dot{height:7px;width:7px;background:#22a56b;border-radius:50%}
+.intro h2{display:block;font:700 clamp(34px,4.5vw,56px)/1.13 var(--display);letter-spacing:-.055em;margin:0 0 22px}.intro h2::before{display:none}
+.gradient-text{color:var(--accent)}.lead{font-size:16px;line-height:1.9;max-width:65ch;color:var(--muted)}
+.hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:25px}.stats{margin-top:36px;padding-top:21px;border-top:1px solid var(--line)}.stat{padding:0 26px 0 0;border:0;background:transparent;min-width:95px}.stat b{font-size:25px}.stat span{font-size:12px}
+section{margin-bottom:76px}.section-kicker{margin-bottom:9px}h2{font-size:29px;letter-spacing:-.035em;margin-bottom:8px}h2::before{display:none}.section-sub{font-size:14px;color:var(--muted);margin:0 0 23px}
+.filters{margin-bottom:21px}.filters .btn{padding:7px 14px;font-size:12px;border-radius:99px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:19px}.card{padding:0 0 19px;overflow:hidden;border-radius:16px;gap:9px;box-shadow:0 8px 28px -26px rgba(20,40,90,.35)}.card::before{display:none}.card:hover{transform:translateY(-4px)}
+.project-visual{height:195px;padding:20px 24px;background:linear-gradient(135deg,#e6edff,#dbe5ff);overflow:hidden}.project-visual.booking{background:linear-gradient(135deg,#dcece9,#c8e5de)}.project-visual.weather{background:linear-gradient(135deg,#dcefff,#c7e3fc)}
+.mock-window{height:190px;background:white;border:1px solid rgba(80,100,150,.12);border-radius:11px;box-shadow:0 18px 30px -18px rgba(33,54,90,.3);padding:10px 13px;color:#1b3052;transform:rotate(-2deg)}.booking .mock-window{transform:rotate(2deg)}.weather .mock-window{transform:rotate(-1deg)}
+.mock-top{display:flex;gap:4px;align-items:center;border-bottom:1px solid #eef1f6;padding-bottom:9px}.mock-top i{width:6px;height:6px;border-radius:50%;background:#d9e1ec}.mock-top i:first-child{background:#ffb7aa}.mock-top span{margin-left:auto;font:700 7px var(--body);letter-spacing:.08em;color:#9ba8bc}.mock-label{display:flex;justify-content:space-between;font-weight:700;font-size:12px;margin-top:12px}.mock-label small{font-weight:500;color:#9ba8bc}.mock-balance{font-size:24px;font-weight:700;letter-spacing:-.04em;margin-top:5px}.mock-balance span{font-size:9px;color:#17a274;background:#e7f8f1;padding:3px 5px;border-radius:5px;vertical-align:middle}.mock-bars{display:flex;align-items:end;gap:9px;height:60px;padding-top:8px}.mock-bars i{flex:1;background:#9eb4fb;border-radius:3px 3px 0 0}.mock-bars i:nth-child(2n){background:#3d62d8}
+.mock-days{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin:13px 0 7px;text-align:center;font-size:8px;color:#73859a}.mock-slots{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.mock-slots i{height:16px;border-radius:4px;background:#d8f2e8}.mock-slots i:nth-child(3n){background:#8ed6bd}.mock-slots i:nth-child(7n){background:#f0d8cc}
+.mock-temp{display:flex;align-items:center;gap:12px;font-weight:700;font-size:34px;margin:9px 0}.mock-temp span{font-size:33px;color:#f2ad3f}.mock-temp small{font-size:10px;font-weight:500;color:#8b9bb2}.mock-forecast{display:flex;gap:6px}.mock-forecast span{flex:1;background:#eff5ff;border-radius:6px;padding:7px 4px;font-size:9px;text-align:center}
+.project-meta,.card h3,.card p,.card .stack,.card .tags,.card .links{margin-left:20px;margin-right:20px}.project-meta{display:flex;justify-content:space-between;font-size:10px;letter-spacing:.11em;color:var(--muted);font-weight:700;margin-top:10px}.featured-label{color:#21876d}.card h3{font-size:19px}.card p{line-height:1.65;font-size:13.5px}.card .stack{margin-top:7px}.stack-label{font-size:10px}.tag.sm{font-size:11px;padding:3px 8px}.card .tags{display:none}.links{margin-top:8px}.links a{font-size:13px}
+.sk-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.sk-card{border-top:1px solid var(--line);padding:20px}.sk-card:hover{border-top-color:var(--accent)}.sk-head h3{font-size:15px}.sk-ico{height:34px;width:34px}.sk{font-size:12px;padding:5px 11px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:500}.sk:hover{background:var(--tag);color:var(--accent);box-shadow:none}.sk-chips{gap:7px}.edu{padding:22px 25px;border-left-width:3px;line-height:1.9}footer{text-align:left;border-top:1px solid var(--line);padding-top:20px}
+@media(min-width:861px){aside{top:28px}}
+@media(max-width:1000px){.wrap{gap:32px;grid-template-columns:255px minmax(0,1fr)}.grid{grid-template-columns:1fr}.project-visual{height:210px}}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;padding:20px 17px 45px}aside{position:static}.intro{padding-top:8px;margin-bottom:55px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-visual{height:165px}}
+@media(max-width:600px){.grid,.sk-grid{grid-template-columns:1fr}.project-visual{height:195px}.intro h2{font-size:38px}section{margin-bottom:58px}}
+@media(prefers-color-scheme:dark){:root{--bg:#101725;--panel:#182337;--ink:#e9effa;--muted:#a1aec4;--line:#2b3a52;--accent:#91aaff;--tag:#233458}.sk{background:#1c2a40}.project-meta{color:var(--muted)}}
+@media print{.intro{margin-bottom:22px}.hero-actions,.project-visual,.section-kicker{display:none}.card{padding-top:10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}section{margin-bottom:20px}}
+
+
+/* Midnight Indigo — consistent dark portfolio theme */
+:root{color-scheme:dark;--bg:#0B1220;--panel:#151F32;--ink:#F1F5F9;--muted:#A4B1C5;--line:#30405A;--accent:#818CF8;--accent-ink:#0B1220;--tag:#252C50;--shadow:0 16px 44px -22px rgba(0,0,0,.65)}
+body{background:#0B1220;background-image:radial-gradient(ellipse 780px 460px at 85% -10%,rgba(99,102,241,.16),transparent 70%),radial-gradient(ellipse 540px 420px at -10% 36%,rgba(67,56,202,.09),transparent 75%)}
+aside{box-shadow:0 20px 55px -32px rgba(0,0,0,.7)}
+.avatar{background:linear-gradient(135deg,#818CF8,#5546BB)}
+.project-visual{background:linear-gradient(135deg,#252B56,#353F7A)}
+.project-visual.booking{background:linear-gradient(135deg,#173D4A,#28536A)}
+.project-visual.weather{background:linear-gradient(135deg,#1C355D,#2B4A7B)}
+.card:hover,.sk-card:hover{box-shadow:0 18px 44px -28px rgba(0,0,0,.8)}
+.sk{background:#1D2940}
+.featured-label{color:#6EE7B7}
+@media(prefers-color-scheme:light){:root{color-scheme:dark;--bg:#0B1220;--panel:#151F32;--ink:#F1F5F9;--muted:#A4B1C5;--line:#30405A;--accent:#818CF8;--accent-ink:#0B1220;--tag:#252C50}}
+@media print{ :root{color-scheme:light;--bg:#fff;--panel:#fff;--ink:#111;--muted:#444;--line:#ccc;--accent:#3544a3;--tag:#eee}body{background:#fff!important;background-image:none!important;color:#111}.card,.sk-card,.edu{background:#fff;color:#111}.sk{background:#fff;color:#111}}
+
+/* Portfolio enhancements */
+html{scroll-padding-top:90px}body:before{content:"";position:fixed;top:0;left:0;height:3px;width:var(--scroll-progress,0%);background:linear-gradient(90deg,#818cf8,#c4b5fd);z-index:1000;pointer-events:none}
+.top-navigation{position:sticky;top:12px;z-index:30;display:flex;flex-wrap:wrap;gap:4px;width:fit-content;max-width:100%;padding:6px;background:rgba(21,31,50,.92);border:1px solid var(--line);border-radius:13px;backdrop-filter:blur(14px);margin:0 0 34px;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.top-navigation a{padding:7px 12px;border-radius:8px;text-decoration:none;font-size:12px;font-weight:600;color:var(--muted)}.top-navigation a:hover,.top-navigation a:focus-visible{background:var(--tag);color:var(--ink)}
+.course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.course-card,.github-panel{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:24px}.course-card h3{font:700 19px var(--display);margin:12px 0}.course-card p,.github-panel p{color:var(--muted);margin:0 0 18px;font-size:14px}.course-num{color:var(--accent);font-size:11px;letter-spacing:.12em;font-weight:700}.course-tags{display:flex;flex-wrap:wrap;gap:7px}.course-tags span{padding:5px 10px;border:1px solid var(--line);border-radius:7px;background:var(--tag);font-size:12px;color:var(--ink)}
+.github-panel{display:flex;align-items:center;justify-content:space-between;gap:20px}.github-panel .github-handle{color:var(--ink);font-weight:700;font-size:17px;margin-bottom:5px;overflow-wrap:anywhere}.github-panel p:last-child{margin:0}.contact-actions{display:flex;flex-wrap:wrap;gap:10px}.copy-feedback{min-height:1.4em;color:var(--accent);font-size:13px}.solo-label{display:inline-block;font-size:12px;color:#b8c0ff;font-weight:600}.detail-trigger{background:transparent;border:0;color:var(--accent);font:600 14px var(--body);cursor:pointer;padding:0}.detail-trigger:hover{text-decoration:underline}.project-dialog{width:min(580px,calc(100% - 30px));max-height:85vh;overflow:auto;border:1px solid var(--line);border-radius:20px;padding:28px;background:#151f32;color:var(--ink);box-shadow:0 30px 100px rgba(0,0,0,.65)}.project-dialog::backdrop{background:rgba(4,8,18,.78);backdrop-filter:blur(5px)}.dialog-head{display:flex;align-items:start;justify-content:space-between;gap:15px}.dialog-head h2{margin:8px 0 16px}.dialog-close{border:1px solid var(--line);background:var(--tag);color:var(--ink);border-radius:8px;padding:8px 12px;cursor:pointer}.project-dialog p{color:var(--muted)}.project-dialog h3{font-size:15px;margin:24px 0 10px}.project-dialog li{margin:7px 0}.project-dialog .contact-actions{margin-top:25px}
+@media(max-width:620px){.course-grid{grid-template-columns:1fr}.github-panel{align-items:start;flex-direction:column}.top-navigation{top:6px;margin-bottom:24px}.top-navigation a{padding:6px 8px;font-size:11px}.project-dialog{padding:20px}}
+@media print{.top-navigation,.contact-actions,.detail-trigger,.project-dialog,#github-section,#contact-section{display:none!important}.course-card{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -157,29 +214,35 @@ footer{text-align:center;color:var(--muted);font-size:13px}
     <p class="role" id="title"></p>
     <p class="status" id="status" hidden><span class="dot"></span><span id="statusText"></span></p>
     <ul class="contact" id="contact"></ul>
+    <div class="sidebar-label">CONNECT & EXPLORE</div>
     <nav>
-      <a class="btn primary" href="#projects">View projects</a>
-      <a class="btn" id="cvBtn" href="#" target="_blank" rel="noopener" hidden>View CV (PDF)</a>
+      <a class="btn primary" href="#projects">View projects ↗</a>
+      <a class="btn" id="cvBtn" href="#" target="_blank" rel="noopener" hidden>Resume (PDF) ↗</a>
     </nav>
   </aside>
 
   <main id="main">
-    <section id="about"><h2>About</h2><p class="lead" id="summary"></p><div class="stats" id="stats"></div></section>
+    <div class="top-navigation" aria-label="Page sections"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#coursework">Coursework</a><a href="#contact-section">Contact</a></div>
+    <section id="about" class="intro"><div class="eyebrow"><span class="eyebrow-dot"></span> AVAILABLE FOR INTERNSHIPS</div><h2>Hi, I build useful things<br><span class="gradient-text">for the web.</span></h2><p class="lead" id="summary"></p><div class="hero-actions"><a class="btn primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="btn" href="mailto:thanythanyathon@gmail.com">Get in touch</a></div><div class="stats" id="stats"></div></section>
     <section id="projects">
-      <h2>Projects</h2>
+      <div class="section-kicker">01 / SELECTED WORK</div><h2>Featured Projects</h2><p class="section-sub">A selection of applications I have built and explored.</p>
       <div class="filters" id="filters" role="group" aria-label="Filter projects by category"></div>
       <div class="grid" id="projectGrid"></div>
     </section>
     <section id="skills">
-      <h2>Skills</h2>
+      <div class="section-kicker">02 / TOOLKIT</div><h2>Technical Skills</h2><p class="section-sub">Technologies and tools I have worked with or studied.</p>
       <div class="sk-wrap"><div class="sk-grid" id="skillList"></div></div>
       <p class="sk-legend" id="skillLegend" hidden></p>
       <div class="learn" id="learning" hidden></div>
     </section>
-    <section id="education"><h2>Education</h2><div id="eduList"></div></section>
-    <footer>Last updated: <span id="updated"></span></footer>
+    <section id="coursework"><div class="section-kicker">03 / LEARNING</div><h2>Relevant Coursework</h2><p class="section-sub">Topics covered in my university studies.</p><div class="course-grid"><article class="course-card"><span class="course-num">01 / WEB DEVELOPMENT</span><h3>Web Design & Development</h3><p>Building web interfaces and working with server-side services and APIs.</p><div class="course-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Web Services</span><span>API Integration</span></div></article><article class="course-card"><span class="course-num">02 / SOFTWARE</span><h3>Software Engineering</h3><p>Working with databases as part of software development.</p><div class="course-tags"><span>Database Fundamentals</span><span>Database Integration</span></div></article></div></section>
+    <section id="education"><div class="section-kicker">04 / BACKGROUND</div><h2>Education</h2><div id="eduList"></div></section>
+    <section id="github-section"><div class="section-kicker">05 / OPEN SOURCE</div><h2>Find me on GitHub</h2><div class="github-panel"><div><p class="github-handle">github.com/thanythanyathon-jpg</p><p>Explore my repositories, code, and ongoing development work.</p></div><a class="btn primary" href="https://github.com/thanythanyathon-jpg" target="_blank" rel="noopener noreferrer">Visit GitHub ↗</a></div></section>
+    <section id="contact-section"><div class="section-kicker">06 / SAY HELLO</div><h2>Let's connect.</h2><p class="section-sub">Currently open to internship opportunities and conversations about web development.</p><div class="contact-actions"><a class="btn primary" href="mailto:thanythanyathon@gmail.com">Send an email ↗</a><button class="btn" id="copyEmail" type="button">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/thanyathon-kitsakun-724b40446/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div><p id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></p></section>
+    <footer>Made with care · Last updated: <span id="updated"></span></footer>
   </main>
 </div>
+<dialog id="projectDialog" class="project-dialog" aria-labelledby="dialogTitle"><div class="dialog-head"><div><div class="section-kicker">PROJECT CASE STUDY</div><h2 id="dialogTitle"></h2></div><button id="closeDialog" class="dialog-close" aria-label="Close project details" type="button">✕</button></div><p id="dialogDescription"></p><p id="dialogRole" class="solo-label"></p><h3>Key features</h3><ul id="dialogFeatures"></ul><h3>Technologies</h3><div id="dialogStack" class="course-tags"></div><div id="dialogLinks" class="contact-actions"></div></dialog>
 
 <script>
 /* ============================================================
@@ -187,9 +250,9 @@ footer{text-align:center;color:var(--muted);font-size:13px}
    ============================================================ */
 const DATA = {
   name: "Thanyathon Kitsakun",
-  title: "Student & Aspiring Web Developer",
+  title: "ICT Student · Web Developer",
   photo: "",            // e.g. "images/me.jpg", or leave empty to show your initial
-  updated: "October 2026",
+  updated: "December 2026",
   status: "Open to internships",
   cv: "CV.pdf",         // file name of your CV in the same folder (names are case-sensitive on GitHub)
   contact: [
@@ -197,21 +260,20 @@ const DATA = {
     { label: "My GitHub", href: "https://github.com/thanythanyathon-jpg" },
     { label: "My LinkedIn", href: "https://www.linkedin.com/in/thanyathon-kitsakun-724b40446/" }
   ],
-  summary: "Student who enjoys building small, practical web tools. Currently looking for internships and projects where I can learn and contribute.",
+  summary: "I’m an Information and Communication Technology student at Mahidol University interested in full-stack web development. I enjoy building practical applications, working with databases, and designing intuitive interfaces. I’m looking for an internship where I can contribute to real projects and grow as a developer.",
   projects: [
-    { icon: "wallet", name: "Expense Tracker", stack: ["HTML", "CSS", "JavaScript", "Supabase", "PostgreSQL", "Auth"], desc: "Log income and spending, see monthly totals and a category breakdown. Works instantly in your browser.", tags: ["Web app"], links: [{ label: "Open app", href: "expense.html" }] },
-    { icon: "calendar", name: "Meeting Room Booking", stack: ["HTML", "CSS", "JavaScript", "Supabase", "PostgreSQL", "Auth", "Realtime"], desc: "Pick a room, date and time on a daily availability grid. Double bookings are blocked automatically.", tags: ["Web app"], links: [{ label: "Open app", href: "booking.html" }] },
-    { icon: "cloud", name: "Weather App", stack: ["HTML", "CSS", "JavaScript", "Open-Meteo API"], desc: "Search any city with live suggestions for current conditions and a 7-day forecast, powered by the free Open-Meteo API.", tags: ["Web app", "API"], links: [{ label: "Open app", href: "weather.html" }] }
+    { role: "Solo Developer", details: ["Track income and expenses", "Review monthly totals and spending categories", "Use Supabase and PostgreSQL for data storage"], icon: "wallet", visual: "expense", number: "01", name: "Expense Tracker", stack: ["HTML", "CSS", "JavaScript", "Supabase", "PostgreSQL", "Auth"], desc: "Log income and spending, see monthly totals and a category breakdown. Works instantly in your browser.", tags: ["Web app"], links: [{ label: "Open app", href: "expense.html" }] },
+    { role: "Solo Developer", details: ["Select rooms and time slots", "View availability on a daily grid", "Prevent overlapping reservations"], icon: "calendar", visual: "booking", number: "02", featured: true, name: "Meeting Room Booking", stack: ["HTML", "CSS", "JavaScript", "Supabase", "PostgreSQL", "Auth", "Realtime"], desc: "Pick a room, date and time on a daily availability grid. Double bookings are blocked automatically.", tags: ["Web app"], links: [{ label: "Open app", href: "booking.html" }] },
+    { role: "Solo Developer", details: ["Search cities with suggestions", "View current weather conditions", "Explore a seven-day forecast using Open-Meteo"], icon: "cloud", visual: "weather", number: "03", name: "Weather App", stack: ["HTML", "CSS", "JavaScript", "Open-Meteo API"], desc: "Search any city with live suggestions for current conditions and a 7-day forecast, powered by the free Open-Meteo API.", tags: ["Web app", "API"], links: [{ label: "Open app", href: "weather.html" }] }
   ],
   /* Skills. kind: "tech" | "soft" | "lang". size = width on large screens ("wide" or "full"). All categories share one style.
      LEVELS (optional, per skill): write { name: "Python", level: "Intermediate" } using Beginner, Intermediate or Advanced.
      A skill shows a level bar ONLY when you set a level; plain strings are shown as simple tags. */
   skills: [
-    { group: "Programming Languages", icon: "code", kind: "tech", size: "wide", items: ["JavaScript", "Python", "Java"] },
-    { group: "Web Development", icon: "web", kind: "tech", size: "wide", items: ["HTML", "CSS"] },
-    { group: "Frameworks & Libraries", icon: "layers", kind: "tech", items: ["React", "TypeScript", "Vite", "Tailwind CSS", "Recharts"] },
-    { group: "Database", icon: "db", kind: "tech", items: ["SQL", "MySQL", "PostgreSQL", "ER Modelling", "Supabase"] },
-    { group: "Development Tools", icon: "tools", kind: "tech", items: ["Git", "GitHub", "Visual Studio Code", "Figma"] },
+    { group: "Frontend", icon: "web", kind: "tech", size: "wide", items: ["HTML", "CSS", "JavaScript", "React", "TypeScript", "Vite", "Tailwind CSS", "Recharts"] },
+    { group: "Backend & Database", icon: "db", kind: "tech", size: "wide", items: ["SQL", "MySQL", "PostgreSQL", "Supabase", "ER Modelling"] },
+    { group: "Programming", icon: "code", kind: "tech", size: "wide", items: ["Python", "Java"] },
+    { group: "Tools & Workflow", icon: "tools", kind: "tech", size: "wide", items: ["Git", "GitHub", "Visual Studio Code", "Figma"] },
     { group: "Software Testing", icon: "shield", kind: "tech", size: "wide",
       note: "Concepts learned through coursework and practical exercises.", items: ["Software Testing Fundamentals"] },
     { group: "Soft Skills", icon: "users", kind: "soft", size: "wide", items: ["Problem-Solving", "Analytical Thinking", "Teamwork and Collaboration", "Adaptability"] },
@@ -261,6 +323,15 @@ const PICONS = {
   cloud: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.25 4.25 0 0 1-.5 8.5H7z"/></svg>'
 };
 
+
+/* Decorative UI previews, not screenshots of the actual projects. */
+function projectVisual(type) {
+  const top = '<div class="mock-top"><i></i><i></i><i></i><span>PREVIEW / CONCEPT</span></div>';
+  if (type === "expense") return '<div class="mock-window">' + top + '<div class="mock-expense"><div class="mock-label">Overview <small>This month</small></div><div class="mock-balance">$ 12,480 <span>↗ 12.8%</span></div><div class="mock-bars"><i style="height:42%"></i><i style="height:66%"></i><i style="height:52%"></i><i style="height:86%"></i><i style="height:63%"></i><i style="height:100%"></i><i style="height:78%"></i></div></div></div>';
+  if (type === "booking") return '<div class="mock-window">' + top + '<div class="mock-booking"><div class="mock-label">Room availability <small>Today</small></div><div class="mock-days"><b>MON</b><b>TUE</b><b>WED</b><b>THU</b><b>FRI</b></div><div class="mock-slots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>';
+  return '<div class="mock-window">' + top + '<div class="mock-weather"><div class="mock-label">Bangkok, Thailand <small>Today</small></div><div class="mock-temp"><span>☀</span> 31° <small>Mostly sunny</small></div><div class="mock-forecast"><span>MON ☀ 32°</span><span>TUE ☁ 30°</span><span>WED ☀ 33°</span></div></div></div>';
+}
+
 /* Projects + category filter */
 const allTags = ["All", ...new Set(DATA.projects.flatMap(p => p.tags))];
 let current = "All";
@@ -268,12 +339,14 @@ function renderProjects() {
   $("projectGrid").replaceChildren(...DATA.projects
     .filter(p => current === "All" || p.tags.includes(current))
     .map((p, i) => el("article", { className: "card" }, [
-      el("div", { className: "pico", innerHTML: PICONS[p.icon] || String(i + 1).padStart(2, "0"), ariaHidden: "true" }),
+      el("div", { className: "project-visual " + (p.visual || ""), ariaHidden: "true", innerHTML: projectVisual(p.visual) }),
+      el("div", { className: "project-meta" }, [el("span", { textContent: "PROJECT / " + (p.number || String(i + 1).padStart(2, "0")) }), ...(p.featured ? [el("span", { className: "featured-label", textContent: "FEATURED" })] : [])]),
       el("h3", { textContent: p.name }),
+      el("span", { className: "solo-label", textContent: p.role }),
       el("p", { textContent: p.desc }),
       ...(p.stack ? [el("div", { className: "stack" }, [el("span", { className: "stack-label", textContent: "Built with" }), ...p.stack.map(t => el("span", { className: "tag sm", textContent: t }))])] : []),
       el("div", { className: "tags" }, p.tags.map(t => el("span", { className: "tag", textContent: t }))),
-      el("div", { className: "links" }, p.links.map(l => el("a", { href: l.href, textContent: l.label, target: /^https?:/.test(l.href) ? "_blank" : "", rel: "noopener" })))
+      el("div", { className: "links" }, [el("button", { className: "detail-trigger", type: "button", textContent: "Project details ↗", onclick: () => openProject(p) }), ...p.links.map(l => el("a", { href: l.href, textContent: "Live project ↗", target: /^https?:/.test(l.href) ? "_blank" : "", rel: "noopener" }))])
     ])));
   [...$("filters").children].forEach(b => b.setAttribute("aria-pressed", b.textContent === current));
 }
@@ -281,6 +354,26 @@ allTags.forEach(t => $("filters").append(el("button", { className: "btn", type: 
 renderProjects();
 if (allTags.length < 3) $("filters").style.display = "none";   // hide the filter only when there is nothing to filter
 
+function openProject(p) {
+  const d = $("projectDialog");
+  $("dialogTitle").textContent = p.name;
+  $("dialogDescription").textContent = p.desc;
+  $("dialogRole").textContent = p.role;
+  $("dialogFeatures").replaceChildren(...p.details.map(t => el("li", { textContent: t })));
+  $("dialogStack").replaceChildren(...p.stack.map(t => el("span", { textContent: t })));
+  $("dialogLinks").replaceChildren(...p.links.map(l => el("a", { className: "btn primary", href: l.href, textContent: "Open project ↗" })));
+  d.showModal();
+}
+$("closeDialog").addEventListener("click", () => $("projectDialog").close());
+$("projectDialog").addEventListener("click", e => { if (e.target === $("projectDialog")) e.target.close(); });
+$("copyEmail").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText("thanythanyathon@gmail.com"); $("copyFeedback").textContent = "Email copied to clipboard."; }
+  catch { $("copyFeedback").textContent = "Copy unavailable. Email: thanythanyathon@gmail.com"; }
+});
+window.addEventListener("scroll", () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  document.documentElement.style.setProperty("--scroll-progress", (max > 0 ? scrollY / max * 100 : 0) + "%");
+}, { passive: true });
 /* Skills */
 const svg = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
 const SKILL_ICONS = {
